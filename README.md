@@ -1,6 +1,8 @@
 # Raj Thaker
 
-I work on voice and messaging at [Bland](https://www.bland.ai/). I built the SIP stack, RTP media server and [iMessage integration](https://www.bland.ai/blog/bland-imessage-a-branded-contact-in-every-customers-phone). Before that, I was the first hire at [Open Ledger](https://www.collective.com/blog/welcome-open-ledger), where I worked on the accounting API and [React SDK](https://rajthaker.com/#open-ledger).
+I work on voice and messaging at [Bland](https://www.bland.ai/). I built the SIP stack, RTP media server and [iMessage integration](https://www.bland.ai/blog/bland-imessage-a-branded-contact-in-every-customers-phone). Rao Vinnakota and I wrote about [how we score calls](https://www.bland.ai/engineering/scoring-every-call).
+
+Before Bland, I was the first hire at [Open Ledger](https://www.collective.com/blog/welcome-open-ledger), where I built the core TypeScript API and [React SDK](https://rajthaker.com/#open-ledger) for embedded accounting.
 
 ## Langbot
 

@@ -14,6 +14,7 @@ I wrote [prediction-fees](https://github.com/langbot-ai/prediction-fees) in Pyth
 
 ## Experiments
 
+- [Pip for Mac](https://rajthaker.com/pip/) is my prototype for prompting a coding agent without speaking. I tested four lip-reading models on the same sentences across two days. [How often did they get it right twice?](https://rajthaker.com/pip/#study)
 - [What happens when a robot replans twice as often?](https://rajthaker.com/shakedown/) With a one-degree camera pan, successful cube transfers fell from 45 to 25 across [50 matched starting states](https://rajthaker.com/shakedown/#seed-study). [Code and results](https://github.com/rajthaker13/shakedown)
 - [Can language models predict behavior from personality scores?](https://rajthaker.com/personas/) I tested six models. Their predictions tracked questionnaire answers much more closely than performance on behavioral tasks. [Paper](https://rajthaker.com/persona-behavior-gap.pdf) · [Code and results](https://github.com/rajthaker13/llm-persona-behavior)
 
